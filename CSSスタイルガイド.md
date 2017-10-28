@@ -1,3 +1,6 @@
+## 概要ブロック
+作品の概要を記入するブロック
+
 ```html
 <section class="works-desc">
 	<h2>実装要件</h2>
